@@ -1,1 +1,1 @@
-* [Home] (https://github.com/chathuwithana/chathuwithana.github.io/wiki)
+* [Home](https://github.com/chathuwithana/chathuwithana.github.io/wiki)
